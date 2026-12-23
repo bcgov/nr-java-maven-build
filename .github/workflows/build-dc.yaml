@@ -57,7 +57,7 @@ jobs:
         with:
           broker_jwt: ${{ secrets.broker_jwt_e985d455_b0ff_470b_8731_e004fcfac915 }}
           intention_path: intention.json
-      - name: Start action java-maven-pipeline-example
+      - name: Start action java-maven-build
         uses: bcgov-nr/action-broker-action-start@v2.1.0
         with:
           action_token: 'ACTION_TOKEN_DCBUILD_0'
@@ -82,7 +82,7 @@ jobs:
         env:
           DEPLOYMENT_CONFIG_PATHS: .jenkins catalog-info.yaml playbooks
           DEPLOY_TYPE: tomcat
-          PROJECT_SLUG: bcgov/java-maven-pipeline-example
+          PROJECT_SLUG: bcgov/nr-java-maven-build
       - name: Push deployment config to registry
         id: publish-dc
         uses: ./.github/actions/oci-publish
@@ -97,7 +97,7 @@ jobs:
             {
               "ca.gov.nrs.io.broker.intention.id": "${{ env.INTENTION_ID }}",
               "ca.gov.nrs.io.broker.intention.url": "${{ env.BROKER_URL }}/v1/intention/${{ env.INTENTION_ID }}",
-              "ca.gov.nrs.io.broker.intention.action.services": "java-maven-pipeline-example"
+              "ca.gov.nrs.io.broker.intention.action.services": "java-maven-build"
             }
       - name: Send build info
         run: |

@@ -1,4 +1,4 @@
-name: Build and publish - java-maven-pipeline-example
+name: Build and publish - java-maven-build
 
 on:
   push:
@@ -18,7 +18,7 @@ env:
   BROKER_URL: https://broker.io.nrs.gov.bc.ca
   BROKER_JWT: ${{ secrets.broker_jwt_e985d455_b0ff_470b_8731_e004fcfac915 }}
   SERVICE_PROJECT: oscar-example
-  SERVICE_NAME: java-maven-pipeline-example
+  SERVICE_NAME: java-maven-build
   DEFAULT_VERSION: ${{ vars.DEFAULT_VERSION || '0.0.0' }}-SNAPSHOT
 
 jobs:
@@ -87,7 +87,7 @@ jobs:
           VERSION: ${{ steps.version-detect.outputs.version }}
       - name: Build intention
         if: ${{ env.BROKER_ENABLED == 'true' }}
-        run: sh ./.github/workflows/build-intention-java-maven-pipeline-example.sh
+        run: sh ./.github/workflows/build-intention-java-maven-build.sh
         env:
           EVENT_REASON: Build ${{ github.ref_name }}
           GITHUB_REPOSITORY: ${{ github.repository}}
@@ -148,7 +148,7 @@ jobs:
         id: publish-artifact
         uses: ./.github/actions/oci-publish
         with:
-          service_name: java-maven-pipeline-example
+          service_name: java-maven-build
           license: Apache-2.0
           project_tag: ${{ steps.set-build-output-parameters.outputs.project_version }}
           publish_dir: .

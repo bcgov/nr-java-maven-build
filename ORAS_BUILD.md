@@ -13,7 +13,7 @@ Quick workflow (zsh-friendly)
 1. From the repo root:
 
 ```bash
-cd /home/andrwils/projects/bcgov/java-maven-pipeline-example
+cd /home/andrwils/projects/bcgov/nr-java-maven-build
 set -euo pipefail
 
 # Load CI environment (reads VERSION) without contacting Vault
@@ -43,7 +43,7 @@ stat -c%s "$TAR_NAME"   # file size in bytes
 2. Create `annotation.json` (recommended; uses `jq` to avoid quoting issues):
 
 ```bash
-REPO_URL="https://github.com/bcgov/java-maven-pipeline-example"
+REPO_URL="https://github.com/bcgov/nr-java-maven-build"
 jq -n --arg id "$ARTIFACT_ID" --arg v "$PROJECT_VERSION" --arg src "$REPO_URL" '{
   "$manifest": {
     "org.opencontainers.image.description": ("Build artifact for " + $id + " version " + $v),
@@ -72,7 +72,7 @@ unset GHCR_TOKEN
 4. Preview the ORAS push command (no automatic push):
 
 ```bash
-ORAS_REPO="ghcr.io/bcgov/java-maven-pipeline-example"
+ORAS_REPO="ghcr.io/bcgov/nr-java-maven-build"
 PROJECT_TAG="$PROJECT_VERSION"
 mkdir -p artifacts
 MANIFEST_FILE="artifacts/${ARTIFACT_ID}-${PROJECT_VERSION}-manifest.json"

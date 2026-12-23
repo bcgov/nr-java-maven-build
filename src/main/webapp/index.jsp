@@ -2,7 +2,7 @@
 <%@ page import="java.util.Properties" %>
 <%
     String version = "N/A";
-    try (InputStream input = getServletContext().getResourceAsStream("/META-INF/maven/bcgov.example/java-maven-pipeline-example/pom.properties")) {
+    try (InputStream input = getServletContext().getResourceAsStream("/META-INF/maven/bcgov.example/java-maven-build/pom.properties")) {
         if (input != null) {
             Properties props = new Properties();
             props.load(input);

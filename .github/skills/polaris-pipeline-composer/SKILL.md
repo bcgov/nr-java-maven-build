@@ -36,7 +36,7 @@ Use this skill for staff-supervised updates that apply the latest Polaris Pipeli
    - `flatten-maven-plugin` — resolves `${revision}` in the published POM
    - `nr-artifactory` repository entry — access to NR Artifactory dependencies
    - Check each pattern with `grep` against `pom.xml`. For each missing pattern:
-     - Apply the change to `pom.xml` using the `java-maven-pipeline-example` POM as a reference.
+     - Apply the change to `pom.xml` using the `java-maven-build` POM as a reference.
      - Summarize changes in chat before continuing.
      - If the POM structure is unusual and the change cannot be applied safely, stop and ask the developer to make the change manually.
 5. Run matching build generator in headless mode:

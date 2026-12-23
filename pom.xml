@@ -2,10 +2,10 @@
   xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
   <modelVersion>4.0.0</modelVersion>
   <groupId>bcgov.example</groupId>
-  <artifactId>java-maven-pipeline-example</artifactId>
+  <artifactId>java-maven-build</artifactId>
   <packaging>war</packaging>
   <version>${revision}</version>
-  <name>java-maven-pipeline-example</name>
+  <name>java-maven-build</name>
   <properties>
     <maven.compiler.source>21</maven.compiler.source>
     <maven.compiler.target>21</maven.compiler.target>

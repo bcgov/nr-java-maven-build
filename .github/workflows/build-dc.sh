@@ -8,7 +8,7 @@ cat ./.github/workflows/build-dc.json | jq "\
     .actions = [] \
     " > intention.json
 
-# Add action for java-maven-pipeline-example
+# Add action for java-maven-build
 jq "\
     .actions += [{
       \"action\": \"package-build\",
@@ -16,7 +16,7 @@ jq "\
       \"provision\": [],
       \"service\": {
         \"project\": \"oscar-example\",
-        \"name\": \"java-maven-pipeline-example\",
+        \"name\": \"java-maven-build\",
         \"environment\": \"tools\"
       },
       \"package\": {
@@ -25,7 +25,7 @@ jq "\
         \"buildGuid\": \"${PACKAGE_BUILD_GUID}\",
         \"buildVersion\": \"${PACKAGE_BUILD_VERSION}\",
         \"buildNumber\": ${PACKAGE_BUILD_NUMBER},
-        \"name\": \"java-maven-pipeline-example-dc\",
+        \"name\": \"java-maven-build-dc\",
         \"type\": \"oci-archive\",
         \"license\": \"\"
       }

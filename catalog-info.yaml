@@ -4,12 +4,12 @@ spec:
   lifecycle: "experimental"
   owner: "Oscar"
 metadata:
-  name: java-maven-pipeline-example
+  name: java-maven-build
   description: "Pipeline testing example for Java + Maven + Tomcat application"
   title: "OSCAR-EXAMPLE"
   annotations:
-    playbook.io.nrs.gov.bc.ca/gitHubOwnerPack: bcgov/java-maven-pipeline-example
-    github.com/project-slug: "bcgov/java-maven-pipeline-example"
+    playbook.io.nrs.gov.bc.ca/gitHubOwnerPack: bcgov/nr-java-maven-build
+    github.com/project-slug: "bcgov/nr-java-maven-build"
     license: Apache-2.0
     composer.io.nrs.gov.bc.ca/polarisComposerDispatchEnrolled: false
 apiVersion: backstage.io/v1alpha1

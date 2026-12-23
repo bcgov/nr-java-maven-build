@@ -12,7 +12,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - package_name: java-maven-pipeline-example/java-maven-pipeline-example
+          - package_name: java-maven-build/java-maven-build
             keep_versions: 10
 
     steps:

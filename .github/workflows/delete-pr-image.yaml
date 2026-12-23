@@ -15,7 +15,7 @@ jobs:
       fail-fast: false
       matrix:
         package_name:
-          - java-maven-pipeline-example/java-maven-pipeline-example
+          - java-maven-build/java-maven-build
 
     steps:
       - name: Delete package version from GHCR

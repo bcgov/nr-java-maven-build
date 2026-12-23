@@ -17,8 +17,8 @@ fi
 
 # Service-specific environment variables
 export PROJECT_NAME="oscar-example"
-export SERVICE_NAME="java-maven-pipeline-example"
-export PACKAGE_REPO="https://maven.pkg.github.com/bcgov/java-maven-pipeline-example"
+export SERVICE_NAME="java-maven-build"
+export PACKAGE_REPO="https://maven.pkg.github.com/bcgov/nr-java-maven-build"
 
 SCRIPT_DIR="$(dirname "${BASH_SOURCE[0]}")"
 # Maven build configuration
